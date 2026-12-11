@@ -101,4 +101,3 @@ func EmptyTrashHandler(c *gin.Context) {
 
 	c.JSON(http.StatusOK, gin.H{"message": "Trash emptied successfully"})
 }
-
